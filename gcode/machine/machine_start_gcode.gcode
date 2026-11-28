@@ -2,11 +2,7 @@
 M117 Warming Up
 M224 ; Turn on LED light
 
-; --- Machine Limits & Motion Settings ---
-M201 X500 Y500 Z100 E5000 ; Set Maximum Acceleration (mm/s^2)
-M203 X500 Y500 Z10 E50    ; Set Maximum Feedrate (mm/s)
-M204 P500 R1000 T500      ; Set Printing (P), Retract (R), and Travel (T) acceleration
-M205 X8 Y8 Z0.4 E5        ; Set Jerk (Advanced Move Settings)
+; --- Motion Settings (acceleration/jerk limits come from Orca's Machine Limits) ---
 M220 S100                 ; Reset Feedrate percentage to 100%
 M221 S100                 ; Reset Flowrate percentage to 100%
 M18 S0                    ; Disable stepper timeout (keeps motors engaged)
@@ -27,6 +23,7 @@ M117 Final Heating...
 M109 S[nozzle_temperature_initial_layer] ; Heat nozzle to print temp
 
 ; --- Stage 4: Purge Line  ---
+M82 ;Absolute extrusion for the purge (Orca switches to relative after)
 G92 E0 ;Reset Extruder
 G1 Z2.0 F3000 ;Move Z Axis up
 G1 X10.1 Y20 Z0.28 F5000.0 ;Move to start position

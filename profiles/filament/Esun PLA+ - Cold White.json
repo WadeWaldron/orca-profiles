@@ -6,7 +6,7 @@
         "Esun PLA+ - Cold White"
     ],
     "filament_vendor": [
-        "Creality"
+        "eSun"
     ],
     "from": "User",
     "hot_plate_temp": [
@@ -20,6 +20,9 @@
     "name": "Esun PLA+ - Cold White",
     "nozzle_temperature": [
         "205"
+    ],
+    "slow_down_layer_time": [
+        "8"
     ],
     "version": "2.3.0.3"
 }

@@ -1,7 +1,4 @@
 {
-    "compatible_printers": [
-        "MyMarlin 0.4 nozzle"
-    ],
     "default_filament_colour": [
         "#B6B6B6"
     ],
@@ -20,6 +17,9 @@
     "name": "Duramic PETG - Transparent",
     "nozzle_temperature": [
         "245"
+    ],
+    "slow_down_layer_time": [
+        "8"
     ],
     "version": "2.3.0.3"
 }
