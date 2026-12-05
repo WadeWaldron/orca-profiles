@@ -1,0 +1,31 @@
+{
+    "default_filament_colour": [
+        "#EEF2F2"
+    ],
+    "filament_settings_id": [
+        "Esun PLA+ - Cold White (Miniatures)"
+    ],
+    "filament_vendor": [
+        "eSun"
+    ],
+    "from": "User",
+    "hot_plate_temp": [
+        "60"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "70"
+    ],
+    "inherits": "Generic PLA @System",
+    "is_custom_defined": "0",
+    "name": "Esun PLA+ - Cold White (Miniatures)",
+    "nozzle_temperature": [
+        "190"
+    ],
+    "slow_down_for_layer_cooling": [
+        "0"
+    ],
+    "slow_down_layer_time": [
+        "8"
+    ],
+    "version": "2.3.0.3"
+}
