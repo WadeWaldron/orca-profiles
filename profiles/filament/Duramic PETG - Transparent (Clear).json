@@ -1,0 +1,43 @@
+{
+    "close_fan_the_first_x_layers": [
+        "3"
+    ],
+    "default_filament_colour": [
+        "#B6B6B6"
+    ],
+    "fan_max_speed": [
+        "20"
+    ],
+    "fan_min_speed": [
+        "0"
+    ],
+    "filament_flow_ratio": [
+        "1.05"
+    ],
+    "filament_settings_id": [
+        "Duramic PETG - Transparent (Clear)"
+    ],
+    "from": "User",
+    "hot_plate_temp_initial_layer": [
+        "90"
+    ],
+    "inherits": "Generic PETG @System",
+    "is_custom_defined": "0",
+    "name": "Duramic PETG - Transparent (Clear)",
+    "nozzle_temperature": [
+        "250"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "250"
+    ],
+    "nozzle_temperature_range_high": [
+        "260"
+    ],
+    "overhang_fan_speed": [
+        "60"
+    ],
+    "slow_down_layer_time": [
+        "8"
+    ],
+    "version": "2.3.0.3"
+}

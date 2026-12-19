@@ -22,9 +22,9 @@ echo "Copied profiles from $src to $dest"
 [[ "${1:-}" == "restore" ]] && exit 0
 
 # Save each G-code block as its own readable file (read-only copies; the JSON is what gets restored).
-# If every profile in a folder has the same G-code for a field, it's saved once as gcode/<folder>/<field>.gcode.
-# If they differ, each profile gets its own copy in gcode/<folder>/<field>/<profile>.gcode.
-GCODE_DIR="$(dirname "$REPO_DIR")/gcode"
+# If every profile in a folder has the same G-code for a field, it's saved once as profiles/gcode/<folder>/<field>.gcode.
+# If they differ, each profile gets its own copy in profiles/gcode/<folder>/<field>/<profile>.gcode.
+GCODE_DIR="$REPO_DIR/gcode"
 rm -rf "$GCODE_DIR"
 for folder in machine filament process; do
   files=("$REPO_DIR/$folder"/*.json)

@@ -8,7 +8,7 @@ G1 Z10 ; Raise Z 10mm for nozzle clearance
 G90 ; Set back to Absolute Positioning
 
 M117 Presenting Print
-G1 X0 Y300 ; Move bed all the way forward (presenting)
+G1 X0 Y0 ; Present print (stock position, matches the firmware's park)
 M106 S0 ; Turn off part cooling fan
 M104 S0 ; Turn off hotend
 M140 S0 ; Turn off bed
