@@ -1,9 +1,1 @@
-# Print test photos and notes (kept locally, not in git)
-/testing/
-
-# Sliced G-code and model files (kept locally, not in git)
-/gcode/
-/stl/
-
-# Calibration prints and results (kept locally, not in git)
-/calibration/
+.DS_Store
