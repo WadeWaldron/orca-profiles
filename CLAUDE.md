@@ -24,4 +24,4 @@ To find what changed between two slices, diff their `; key = value` header lines
 
 ## Resin Style Supports plugin
 
-The plugin lives in its own repo (`resin-style-supports`). The Miniatures (Resin Supports) process profiles store its settings in `print_plugin_config_overrides`; when the plugin changes a setting's key, update those profiles to match.
+The plugin lives in its own repo: https://github.com/WadeWaldron/resin-style-supports. The Miniatures (Resin Supports) process profiles store its settings in `print_plugin_config_overrides`; when the plugin changes a setting's key, update those profiles to match.
